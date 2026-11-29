@@ -19,7 +19,7 @@
             "open_issues": 219,
             "owner": "reworkd",
             "repo": "AgentGPT",
-            "stars": 36267,
+            "stars": 36272,
             "topics": [
               "agent",
               "agentgpt",
@@ -56,7 +56,7 @@
             "open_issues": 103,
             "owner": "Alibaba-NLP",
             "repo": "DeepResearch",
-            "stars": 20192,
+            "stars": 20193,
             "topics": [
               "agent",
               "alibaba",
@@ -87,7 +87,7 @@
             "open_issues": 13,
             "owner": "accomplish-ai",
             "repo": "coworker",
-            "stars": 10777,
+            "stars": 10779,
             "topics": []
           },
           "first_seen": "2026-08-29T00:58:07.016Z"
@@ -125,8 +125,8 @@
             "id": 1054838518,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-26T10:03:58Z",
-            "open_issues": 295,
+            "last_commit": "2026-11-29T15:28:09Z",
+            "open_issues": 298,
             "owner": "cuga-project",
             "repo": "cuga-agent",
             "stars": 1203,
@@ -192,7 +192,7 @@
             "open_issues": 4,
             "owner": "alibaba",
             "repo": "qz-browser-agent",
-            "stars": 230,
+            "stars": 232,
             "topics": [
               "ai-agent",
               "browser-agent",
@@ -222,7 +222,7 @@
             "open_issues": 0,
             "owner": "jasonzliang",
             "repo": "caesar-agent",
-            "stars": 21,
+            "stars": 22,
             "topics": [
               "agentic-ai",
               "agentic-rag",
@@ -256,11 +256,11 @@
                 "id": 666299222,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T21:40:54Z",
+                "last_commit": "2026-11-28T23:09:29Z",
                 "open_issues": 32,
                 "owner": "openinterpreter",
                 "repo": "openinterpreter",
-                "stars": 68987,
+                "stars": 68998,
                 "topics": [
                   "acp",
                   "coding-agent",
@@ -289,7 +289,7 @@
                 "open_issues": 59,
                 "owner": "bytedance",
                 "repo": "UI-TARS",
-                "stars": 11705,
+                "stars": 11708,
                 "topics": [
                   "research"
                 ]
@@ -312,7 +312,7 @@
                 "open_issues": 109,
                 "owner": "OthersideAI",
                 "repo": "self-operating-computer",
-                "stars": 10315,
+                "stars": 10319,
                 "topics": [
                   "automation",
                   "openai",
@@ -369,7 +369,7 @@
             "open_issues": 8,
             "owner": "vostride",
             "repo": "agent-qa",
-            "stars": 827,
+            "stars": 828,
             "topics": [
               "ai-agents",
               "ai-testing",
@@ -430,11 +430,11 @@
                 "id": 614765452,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T22:42:36Z",
-                "open_issues": 791,
+                "last_commit": "2026-11-29T23:01:05Z",
+                "open_issues": 794,
                 "owner": "Significant-Gravitas",
                 "repo": "AutoGPT",
-                "stars": 188204,
+                "stars": 188228,
                 "topics": [
                   "agentic-ai",
                   "agents",
@@ -467,7 +467,7 @@
                 "open_issues": 73,
                 "owner": "bytebot-ai",
                 "repo": "bytebot",
-                "stars": 11077,
+                "stars": 11076,
                 "topics": [
                   "agent",
                   "agentic-ai",
@@ -550,7 +550,7 @@
                 "open_issues": 54,
                 "owner": "microsoft",
                 "repo": "CUAWright",
-                "stars": 6107,
+                "stars": 6110,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:58:07.016Z"
@@ -571,7 +571,7 @@
                 "open_issues": 53,
                 "owner": "agentrhq",
                 "repo": "webcmd",
-                "stars": 2798,
+                "stars": 2800,
                 "topics": [
                   "ai-agents",
                   "browser-automation",
@@ -596,11 +596,11 @@
                 "id": 1237338198,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-28T22:40:23Z",
-                "open_issues": 16,
+                "last_commit": "2026-11-29T21:39:10Z",
+                "open_issues": 18,
                 "owner": "oss-invisible",
                 "repo": "playwright",
-                "stars": 2591,
+                "stars": 2582,
                 "topics": [
                   "akamai",
                   "anti-detect-browser",
@@ -668,7 +668,7 @@
                 "id": 941344611,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-28T01:20:01Z",
+                "last_commit": "2026-11-29T23:03:37Z",
                 "open_issues": 11,
                 "owner": "hud-evals",
                 "repo": "hud-python",
@@ -699,7 +699,7 @@
                 "id": 1028470147,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T08:54:43Z",
+                "last_commit": "2026-11-28T23:50:31Z",
                 "open_issues": 11,
                 "owner": "fullselfbrowsing",
                 "repo": "FSB",
@@ -894,7 +894,7 @@
             "open_issues": 10,
             "owner": "mishushakov",
             "repo": "llm-scraper",
-            "stars": 6965,
+            "stars": 6969,
             "topics": [
               "ai",
               "artificial-intelligence",
@@ -993,7 +993,7 @@
             "id": 1183525901,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T22:02:15Z",
+            "last_commit": "2026-11-29T22:09:06Z",
             "open_issues": 1,
             "owner": "plasmate-labs",
             "repo": "plasmate",
@@ -1041,7 +1041,7 @@
             "open_issues": 11,
             "owner": "reworkd",
             "repo": "bananalyzer",
-            "stars": 332,
+            "stars": 333,
             "topics": []
           },
           "first_seen": "2026-08-29T00:58:07.016Z"
@@ -1114,10 +1114,10 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2026-11-18T05:00:33Z",
-            "open_issues": 56,
+            "open_issues": 60,
             "owner": "ServiceNow",
             "repo": "BrowserGym",
-            "stars": 1450,
+            "stars": 1451,
             "topics": [
               "ai",
               "llm",
@@ -1142,7 +1142,7 @@
             "open_issues": 136,
             "owner": "TIGER-AI-Lab",
             "repo": "ClawBench",
-            "stars": 1376,
+            "stars": 1379,
             "topics": [
               "agent-evaluation",
               "agentic-ai",
@@ -1184,7 +1184,7 @@
             "open_issues": 102,
             "owner": "TIGER-AI-Lab",
             "repo": "WebsiteBench",
-            "stars": 827,
+            "stars": 846,
             "topics": [
               "agent-evaluation",
               "ai",
@@ -1257,7 +1257,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:46:40.871Z",
+    "last_updated": "2026-11-29T23:07:09.012Z",
     "original_repository_info": {
       "archived": false,
       "description": "🔥 A list of tools, frameworks, and resources for building AI web agents",
@@ -1266,10 +1266,10 @@
       "language": "Python",
       "license": "NOASSERTION",
       "last_commit": "2026-11-10T20:42:56Z",
-      "open_issues": 100,
+      "open_issues": 103,
       "owner": "steel-dev",
       "repo": "awesome-web-agents",
-      "stars": 1619,
+      "stars": 1618,
       "topics": [
         "ai",
         "ai-agents",
